@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shop earbuds, headphones and handsfree at Sana Traders. Browse our audio accessories and order through WhatsApp.">
+  <meta name="theme-color" content="#101010">
+  <title>Sana Traders | Premium Audio Accessories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">PREMIUM AUDIO ACCESSORIES <span>·</span> FRIENDLY CUSTOMER SUPPORT</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sana Traders home"><span class="brand-mark">ST</span><span>SANA <b>TRADERS</b><small>YOUR AUDIO, YOUR STYLE</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="#home">Home</a><a href="#products">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <button class="cart-trigger" id="open-cart" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">SOUND THAT MOVES WITH YOU</p>
+        <h1>Find your<br><em>perfect sound.</em></h1>
+        <p class="hero-text">Discover earbuds, headphones and handsfree essentials selected for your everyday listening.</p>
+        <a class="button button-gold" href="#products">Explore the collection <span>→</span></a>
+        <p class="hero-footnote">A thoughtful audio-shopping experience, backed by friendly support.</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative headphone illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="headphone-art"><div class="headband"></div><div class="earcup left"></div><div class="earcup right"></div></div>
+        <div class="sound-dot dot-one"></div><div class="sound-dot dot-two"></div><div class="sound-dot dot-three"></div>
+        <span class="art-caption">LISTEN<br>YOUR WAY</span>
+      </div>
+    </section>
+
+    <section class="trust-strip"><span>✦ Quality-focused selection</span><span>✦ Customer-friendly support</span><span>✦ Easy WhatsApp checkout</span></section>
+
+    <section class="section" id="products">
+      <div class="section-heading"><p class="eyebrow">THE COLLECTION</p><h2>Shop audio essentials</h2><p>Add items to your bag and send your order enquiry directly to us on WhatsApp.</p></div>
+      <div class="category-pills" role="group" aria-label="Filter products">
+        <button class="filter-pill active" data-filter="all">All products</button>
+        <button class="filter-pill" data-filter="earbuds">Earbuds</button>
+        <button class="filter-pill" data-filter="headphones">Headphones</button>
+        <button class="filter-pill" data-filter="handsfree">Handsfree</button>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="edit-note">Prices and product availability are confirmed by our team on WhatsApp. Product names and details can be edited in <code>script.js</code>.</p>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-badge">ST</div><div><p class="eyebrow">WHY SANA TRADERS</p><h2>Your trust is<br><em>our priority.</em></h2><p>We aim to make shopping for audio accessories straightforward, with clear product information and customer-friendly support.</p><p class="slogan">“Your Trust, Our Priority – Every Purchase, A Promise of Quality!”</p></div></section>
+
+    <section class="contact-section" id="contact"><p class="eyebrow">LET'S CONNECT</p><h2>Need a little<br>more information?</h2><p>Ask us about product models, prices, availability and delivery.</p><a class="button button-gold" id="contact-whatsapp" href="https://wa.me/923296963148" target="_blank" rel="noopener">Chat on WhatsApp <span>↗</span></a><a class="email-link" href="mailto:malishahid524@gmail.com">malishahid524@gmail.com</a></section>
+  </main>
+
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping bag</h2></div><button class="icon-button" id="close-cart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cart-items"><p class="empty-cart">Your bag is empty. Add something you like from the collection.</p></div>
+    <div class="cart-footer"><p class="price-note">Final prices and delivery charges will be confirmed by our team.</p><button class="button button-gold checkout-button" id="checkout-button" disabled>Send order on WhatsApp ↗</button><button class="clear-cart" id="clear-cart">Clear bag</button></div>
+  </aside>
+
+  <footer><a class="footer-brand" href="#home">SANA TRADERS</a><span>Earbuds · Headphones · Handsfree</span><div class="footer-contact"><a href="mailto:malishahid524@gmail.com">malishahid524@gmail.com</a><a href="https://wa.me/923296963148" target="_blank" rel="noopener">+92 329 6963148</a></div><span>© <span id="year"></span> Sana Traders</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>

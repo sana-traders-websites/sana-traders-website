@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--bg:#101010;--panel:#191919;--gold:#d7b46a;--cream:#f2eee5;--muted:#aaa49a;--line:#34312b}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.site-header{height:82px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12;background:#101010;position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:12px;font-size:15px;letter-spacing:2px}.brand b{color:var(--gold)}.brand small{display:block;font-size:8px;letter-spacing:2.4px;color:var(--muted);margin-top:5px}.brand-mark{width:38px;height:38px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:'Playfair Display';font-size:16px}.nav{display:flex;gap:32px;color:#c9c3b8;font-size:13px}.nav a:hover,.text-link:hover{color:var(--gold)}.menu-toggle{display:none;background:none;color:var(--cream);border:0;font-size:25px}.hero{min-height:600px;padding:80px 10vw;display:grid;grid-template-columns:1fr 1fr;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 75% 48%,#3a3020 0%,#171512 33%,#101010 70%)}.eyebrow{color:var(--gold);font-size:10px;font-weight:700;letter-spacing:3px}.hero h1,.about-section h2,.contact-section h2{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,78px);line-height:1.02;margin:20px 0}.hero h1 em,.about-section h2 em{color:var(--gold);font-weight:600}.hero-text{color:var(--muted);line-height:1.8;max-width:420px;font-size:15px;margin-bottom:32px}.button{display:inline-flex;align-items:center;gap:28px;padding:15px 21px;font-size:12px;font-weight:700;letter-spacing:.4px}.button-gold{background:var(--gold);color:#17130c}.button-gold:hover{background:#e8cb8c}.hero-art{height:390px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid #d7b46a35;border-radius:50%;width:340px;height:340px}.orbit-two{width:260px;height:260px;border-style:dashed}.headphone-art{position:relative;width:240px;height:260px;z-index:2}.headband{position:absolute;width:190px;height:190px;border:23px solid var(--gold);border-bottom:0;border-radius:110px 110px 0 0;left:25px;top:10px;filter:drop-shadow(0 12px 18px #000)}.earcup{position:absolute;width:58px;height:105px;background:linear-gradient(90deg,#4d4637,#c5a45e,#5d5138);border:5px solid #27231b;border-radius:20px;top:170px;box-shadow:0 12px 25px #000}.earcup.left{left:5px}.earcup.right{right:5px}.sound-dot{position:absolute;border:1px solid var(--gold);border-radius:50%;width:12px;height:12px}.dot-one{top:65px;right:45px}.dot-two{bottom:65px;left:45px;width:7px;height:7px}.dot-three{top:115px;left:35px;width:5px;height:5px}.art-caption{position:absolute;right:2%;bottom:20px;color:var(--gold);font-size:10px;letter-spacing:3px;line-height:1.8}.trust-strip{display:flex;justify-content:center;gap:8vw;padding:22px 5vw;border-block:1px solid var(--line);color:#c9c3b8;font-size:11px;letter-spacing:.3px}.section{padding:100px 8vw}.section-heading{text-align:center;margin-bottom:48px}.section-heading h2{font:600 42px 'Playfair Display';margin:12px 0}.section-heading>p:last-child{color:var(--muted);font-size:13px}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product-card{background:var(--panel);border:1px solid #ffffff10}.product-visual{height:245px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 55%,#4a402d,#201e19 65%)}.visual-label{position:absolute;top:18px;left:18px;color:#d9c89f;font-size:9px;letter-spacing:2px}.product-info{padding:22px;display:flex;flex-direction:column;gap:18px}.product-info h3{font:600 22px 'Playfair Display';margin:0 0 7px}.product-info p{font-size:12px;color:var(--muted);margin:0}.text-link{border:0;background:none;color:var(--gold);padding:0;text-align:left;font:600 11px 'DM Sans';cursor:pointer}.earbud{position:absolute;width:40px;height:83px;background:linear-gradient(90deg,#6d675d,#eee8dc,#777064);border-radius:25px 25px 15px 15px;top:74px;box-shadow:0 15px 22px #0008}.earbud:after{content:'';position:absolute;width:17px;height:42px;background:#b8b0a2;border-radius:0 0 10px 10px;bottom:-30px;left:11px}.e1{left:34%;transform:rotate(-18deg)}.e2{right:30%;top:93px;transform:rotate(18deg)}.case{position:absolute;width:105px;height:65px;background:linear-gradient(#eee8dc,#777064);border-radius:22px;bottom:27px;left:calc(50% - 52px);box-shadow:0 16px 22px #0009}.big-headphones{position:absolute;width:170px;height:170px;left:calc(50% - 85px);top:47px;border:17px solid #c6a45e;border-bottom:0;border-radius:100px 100px 0 0}.big-headphones i,.big-headphones b{position:absolute;top:115px;width:48px;height:78px;border-radius:15px;background:linear-gradient(90deg,#34312a,#b49a64,#302b22);border:5px solid #171512}.big-headphones i{left:-25px}.big-headphones b{right:-25px}.wire{position:absolute;left:50%;top:45px;width:130px;height:150px;border:3px solid #d7d0c1;border-top:0;border-radius:0 0 70px 70px;transform:translateX(-50%)}.bud{position:absolute;width:30px;height:48px;border-radius:16px;background:linear-gradient(90deg,#777064,#eee8dc);top:165px}.b1{left:calc(50% - 65px);transform:rotate(20deg)}.b2{right:calc(50% - 65px);transform:rotate(-20deg)}.edit-note{text-align:center;color:#837d73;font-size:11px;margin-top:25px}.about-section{padding:85px 15vw;background:#1a1916;display:grid;grid-template-columns:180px 1fr;gap:55px;align-items:center}.about-badge{width:150px;height:150px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:600 48px 'Playfair Display';transform:rotate(-7deg)}.about-section h2{font-size:52px;margin:15px 0}.about-section p:not(.eyebrow){max-width:550px;color:var(--muted);font-size:13px;line-height:1.9}.about-section .slogan{color:var(--gold)!important;font-style:italic}.contact-section{text-align:center;padding:100px 20px}.contact-section h2{font-size:55px}.contact-section>p:not(.eyebrow){color:var(--muted);font-size:13px;margin-bottom:28px}.contact-section small{display:block;color:#817b71;font-size:10px;margin-top:18px}code{color:var(--gold)}footer{padding:26px 8vw;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:10px}.footer-brand{color:var(--gold);letter-spacing:2px;font-weight:700}
+@media(max-width:760px){.site-header{height:70px;padding:0 6vw}.menu-toggle{display:block}.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#151515;padding:22px 7vw;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.hero{grid-template-columns:1fr;padding:65px 8vw 30px;text-align:center}.hero-text{margin-inline:auto}.hero-art{height:310px}.orbit{width:270px;height:270px}.orbit-two{width:210px;height:210px}.headphone-art{transform:scale(.8)}.art-caption{right:5%;bottom:0}.trust-strip{flex-direction:column;align-items:center;gap:12px}.section{padding:70px 7vw}.section-heading h2{font-size:36px}.product-grid{grid-template-columns:1fr}.product-visual{height:230px}.about-section{padding:65px 9vw;grid-template-columns:1fr;gap:30px}.about-badge{width:95px;height:95px;font-size:32px}.about-section h2,.contact-section h2{font-size:45px}footer{flex-direction:column;align-items:center;text-align:center}}
+
+/* Sana Traders storefront additions */
+:root { --gold: #c8a45d; --gold-light: #e6cf9d; }
+body { background: #0d0d0d; }
+.announcement { padding: 9px 16px; text-align: center; background: #c8a45d; color: #15120c; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
+.announcement span { padding: 0 8px; }
+.site-header { grid-template-columns: 1fr auto auto; }
+.cart-trigger { border: 1px solid rgba(200,164,93,.6); color: #f5f0e6; background: transparent; padding: 10px 15px; border-radius: 3px; cursor: pointer; font: inherit; font-size: 13px; letter-spacing: .5px; }
+.cart-trigger span { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin-left: 7px; border-radius: 50%; background: var(--gold); color: #111; font-size: 11px; font-weight: 700; }
+.hero-footnote { margin-top: 24px; color: #a49d8e; font-size: 12px; letter-spacing: .3px; }
+.category-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin: 0 0 28px; }
+.filter-pill { border: 1px solid #4a4234; border-radius: 30px; background: transparent; color: #c9c2b5; padding: 9px 17px; cursor: pointer; font: inherit; font-size: 12px; }
+.filter-pill.active, .filter-pill:hover { background: var(--gold); border-color: var(--gold); color: #15120c; }
+.product-grid { align-items: stretch; }
+.product-card { overflow: hidden; }
+.product-visual { position: relative; min-height: 230px; display: grid; place-items: center; overflow: hidden; background: radial-gradient(circle at 50% 45%, #393126 0, #1b1915 42%, #121212 75%); }
+.product-visual.headphones { background: radial-gradient(circle at 50% 45%, #343434 0, #1c1c1c 45%, #111 78%); }
+.product-visual.handsfree { background: radial-gradient(circle at 50% 45%, #3c3426 0, #201d18 45%, #111 78%); }
+.visual-label { position: absolute; top: 17px; left: 18px; color: var(--gold-light); font-size: 9px; letter-spacing: 2px; }
+.product-symbol { color: #d5b879; font-family: Georgia, serif; font-size: 90px; line-height: 1; text-shadow: 0 12px 35px #000; }
+.visual-brand { position: absolute; right: 16px; bottom: 14px; color: #777064; font-size: 8px; letter-spacing: 2px; }
+.product-info { min-height: 160px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
+.product-info h3 { margin-bottom: 7px; }
+.price-request { display: inline-block; margin-top: 9px; color: var(--gold-light); font-size: 11px; letter-spacing: .5px; }
+.add-button { width: 100%; display: flex; justify-content: space-between; align-items: center; border: 1px solid rgba(200,164,93,.55); padding: 11px 13px; background: transparent; color: #e8d6b0; cursor: pointer; font: inherit; font-size: 12px; transition: .2s; }
+.add-button:hover { background: var(--gold); color: #15120c; }
+.add-button span { font-size: 18px; }
+.edit-note { margin-top: 24px; text-align: center; color: #928b7e; font-size: 12px; }
+.email-link { display: block; margin-top: 20px; color: var(--gold-light); text-decoration: none; font-size: 13px; }
+.footer-contact { display: flex; flex-direction: column; gap: 5px; }
+.footer-contact a { color: #a99f8d; text-decoration: none; font-size: 11px; }
+.cart-backdrop { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.68); backdrop-filter: blur(2px); }
+.cart-backdrop[hidden] { display: none; }
+.cart-drawer { position: fixed; z-index: 21; top: 0; right: 0; width: min(440px, 100%); height: 100dvh; display: flex; flex-direction: column; padding: 26px; background: #171613; border-left: 1px solid #51442d; transform: translateX(105%); transition: transform .28s ease; box-shadow: -20px 0 60px rgba(0,0,0,.4); }
+.cart-drawer.open { transform: translateX(0); }
+.cart-header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 22px; border-bottom: 1px solid #39342a; }
+.cart-header .eyebrow { margin-bottom: 6px; }
+.cart-header h2 { margin: 0; color: #f5efe3; font-family: 'Playfair Display', Georgia, serif; font-size: 27px; }
+.icon-button { border: 0; background: none; color: #e6d6b7; font-size: 32px; cursor: pointer; }
+.cart-items { flex: 1; overflow-y: auto; padding: 12px 0; }
+.empty-cart { padding: 30px 8px; color: #aaa18f; text-align: center; line-height: 1.7; font-size: 13px; }
+.cart-item { display: grid; grid-template-columns: 48px 1fr 25px; gap: 13px; align-items: start; padding: 17px 0; border-bottom: 1px solid #39342a; }
+.cart-item-icon { display: grid; place-items: center; width: 48px; height: 48px; background: #282319; color: var(--gold-light); font-size: 23px; }
+.cart-item-details h3 { margin: 1px 0 4px; color: #f1eadc; font-size: 14px; }
+.cart-item-details p { margin: 0 0 10px; color: #a59b88; font-size: 11px; }
+.quantity-control { display: inline-flex; align-items: center; gap: 13px; border: 1px solid #4b4232; padding: 3px 7px; color: #f4ead5; }
+.quantity-control button, .remove-item { border: 0; background: none; color: var(--gold-light); cursor: pointer; font-size: 17px; }
+.remove-item { color: #a69b88; font-size: 23px; }
+.cart-footer { padding-top: 18px; border-top: 1px solid #39342a; }
+.price-note { color: #aaa18f; font-size: 11px; line-height: 1.6; }
+.checkout-button { width: 100%; border: 0; cursor: pointer; }
+.checkout-button:disabled { opacity: .4; cursor: not-allowed; }
+.clear-cart { display: block; margin: 13px auto 0; border: 0; background: none; color: #aaa18f; text-decoration: underline; cursor: pointer; font: inherit; font-size: 11px; }
+body.cart-open { overflow: hidden; }
+@media (max-width: 700px) {
+  .site-header { grid-template-columns: 1fr auto auto; gap: 10px; }
+  .cart-trigger { padding: 8px 10px; font-size: 11px; }
+  .brand { font-size: 13px; }
+  .brand-mark { width: 36px; height: 36px; }
+  .announcement { font-size: 8px; letter-spacing: 1.2px; }
+  .product-visual { min-height: 190px; }
+  .cart-drawer { padding: 20px; }
+  footer { gap: 12px; }
+}

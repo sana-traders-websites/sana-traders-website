@@ -29,10 +29,14 @@ function renderProducts(filter = 'all') {
   productGrid.innerHTML = visible.map(product => `
     <article class="product-card">
       <div class="product-visual ${product.category}">
-        <span class="visual-label">${product.tag}</span>
-        <span class="product-symbol" aria-hidden="true">${product.symbol}</span>
-        <span class="visual-brand">SANA TRADERS</span>
-      </div>
+    <img
+        src="${product.image}"
+        alt="${product.name}"
+        class="product-image"
+    >
+    <span class="visual-label">${product.tag}</span>
+    <span class="visual-brand">SANA TRADERS</span>
+</div>
       <div class="product-info">
         <div><h3>${product.name}</h3><p>${product.description}</p><span class="price-request">Price on request</span></div>
         <button class="add-button" data-add="${product.id}">Add to bag <span>＋</span></button>

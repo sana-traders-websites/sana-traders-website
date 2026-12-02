@@ -5,12 +5,12 @@ const BUSINESS_EMAIL = 'malishahid524@gmail.com';
 // Starter catalogue: replace these sample names/descriptions with your actual stock.
 // Prices are intentionally not invented; confirm prices with customers on WhatsApp.
 const PRODUCTS = [
-  { id: 'earbuds-01', name: 'Wireless Earbuds', category: 'earbuds', price: 1500', images: image/file_000000007a9481f59150632eee17242c.png', description: 'Compact everyday wireless audio.', tag: 'WIRELESS', symbol: '◖)))' },
-  { id: 'earbuds-02', name: 'Bluetooth Earbuds', category: 'earbuds', price: 1500', images: image/file_0000000074f882129530597562973c97.png', description: 'A convenient choice for music and calls.', tag: 'EVERYDAY', symbol: '♫' },
-  { id: 'earbuds-03', name: 'Wireless Earbuds', category: 'earbuds', price: 1500', images: image/file_00000000a57881f5b36f669b02ab3edd.png', description: 'Over-ear listening for your daily routine.', tag: 'IMMERSIVE', symbol: '◉' },
-  { id: 'earbuds-04', name: 'Classic Earbuds', category: 'earbuds', price: 1500', images: image/Premium Wireless Earbuds Advertisement.png', description: 'A simple audio essential for everyday use.', tag: 'COMFORT', symbol: '⌒' },
-  { id: 'earbuds-05', name: 'Wireless Earbuds', category: 'earbuds', price: 1500', images: image/SANA Traders Wireless Earbuds Advertisement.png', description: 'Straightforward audio for compatible devices.', tag: 'CLASSIC', symbol: '♬' },
-  { id: 'neckbands-01', name: 'Wireless Neckband', category: 'neckbands', price: 1600', images: image/file_00000000d05081f5853d47d542392c49.png', description: 'A compact option for calls and listening.', tag: 'DAILY USE', symbol: '〰' }
+  { id: 'earbuds-01', name: 'Wireless Earbuds', category: 'earbuds', price: 1500', image: images/file_000000007a9481f59150632eee17242c.png', description: 'Compact everyday wireless audio.', tag: 'WIRELESS', symbol: '◖)))' },
+  { id: 'earbuds-02', name: 'Bluetooth Earbuds', category: 'earbuds', price: 1500', image: images/file_0000000074f882129530597562973c97.png', description: 'A convenient choice for music and calls.', tag: 'EVERYDAY', symbol: '♫' },
+  { id: 'earbuds-03', name: 'Wireless Earbuds', category: 'earbuds', price: 1500', image: images/file_00000000a57881f5b36f669b02ab3edd.png', description: 'Over-ear listening for your daily routine.', tag: 'IMMERSIVE', symbol: '◉' },
+  { id: 'earbuds-04', name: 'Classic Earbuds', category: 'earbuds', price: 1500', image: images/Premium Wireless Earbuds Advertisement.png', description: 'A simple audio essential for everyday use.', tag: 'COMFORT', symbol: '⌒' },
+  { id: 'earbuds-05', name: 'Wireless Earbuds', category: 'earbuds', price: 1500', image: images/SANA Traders Wireless Earbuds Advertisement.png', description: 'Straightforward audio for compatible devices.', tag: 'CLASSIC', symbol: '♬' },
+  { id: 'neckbands-01', name: 'Wireless Neckband', category: 'neckbands', price: 1600', image: images/file_00000000d05081f5853d47d542392c49.png', description: 'A compact option for calls and listening.', tag: 'DAILY USE', symbol: '〰' }
 ];
 
 const cart = new Map();
